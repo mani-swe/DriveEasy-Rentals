@@ -1,0 +1,16 @@
+DELACRUZ FLEET PARTS   --   SUPPLIER INVOICE
+----------------------------------------------------
+Invoice No :   INV-2026-1019      Date: 07/29/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Suzuki Swift   [Plate: XYZ-985]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Full Synthetic Oil & Filter Change          2   $ 65.06   $ 130.12
+Brake Pad Replacement (Front Axle)          2   $158.56   $ 317.12
+------------------------------------------------------------------
+                                              Subtotal: $ 447.24
+                                        Sales Tax (8%): $  35.78
+                                       TOTAL DUE (USD): $ 483.02
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

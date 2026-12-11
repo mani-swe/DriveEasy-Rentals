@@ -1,0 +1,29 @@
+{
+  "doc_id": "doc_001",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1001",
+  "issue_date": "2026-10-16",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Rodriguez Auto Care",
+  "vehicle": null,
+  "line_items": [
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 191.55,
+      "amount": 191.55
+    },
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 1,
+      "unit_price": 146.57,
+      "amount": 146.57
+    }
+  ],
+  "subtotal": 338.12,
+  "tax": null,
+  "total": 338.12,
+  "currency": "USD"
+}

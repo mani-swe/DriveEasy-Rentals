@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_002",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5002",
+  "issue_date": "2026-11-04",
+  "pickup_date": "2026-11-05",
+  "return_date": "2026-11-11",
+  "party_name": "Daniel Doyle",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "NYC-303"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 6,
+      "unit_price": 73.64,
+      "amount": 441.84
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 26.74,
+      "amount": 26.74
+    },
+    {
+      "description": "Collision Damage Waiver (CDW)",
+      "quantity": 6,
+      "unit_price": 17.78,
+      "amount": 106.68
+    }
+  ],
+  "subtotal": 575.26,
+  "tax": 57.53,
+  "total": 632.79,
+  "currency": "USD"
+}

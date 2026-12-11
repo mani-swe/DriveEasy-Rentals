@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_048",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5048",
+  "issue_date": "2026-07-22",
+  "pickup_date": "2026-07-23",
+  "return_date": "2026-07-28",
+  "party_name": "Phillip Ryan",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "LHR-271"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 5,
+      "unit_price": 69.24,
+      "amount": 346.2
+    },
+    {
+      "description": "Collision Damage Waiver (CDW)",
+      "quantity": 5,
+      "unit_price": 24.65,
+      "amount": 123.25
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 21.62,
+      "amount": 21.62
+    }
+  ],
+  "subtotal": 491.07,
+  "tax": 49.11,
+  "total": 540.18,
+  "currency": "USD"
+}

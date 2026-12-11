@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_020",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5020",
+  "issue_date": "2026-08-26",
+  "pickup_date": "2026-08-29",
+  "return_date": "2026-09-05",
+  "party_name": "Mark Diaz",
+  "vehicle": {
+    "make": "Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "license_plate": "RNT-294"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 7,
+      "unit_price": 56.87,
+      "amount": 398.09
+    }
+  ],
+  "subtotal": 398.09,
+  "tax": 39.81,
+  "total": 437.9,
+  "currency": "USD"
+}

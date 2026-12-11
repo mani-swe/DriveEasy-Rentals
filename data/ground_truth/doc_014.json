@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_014",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5014",
+  "issue_date": "2026-09-11",
+  "pickup_date": "2026-09-14",
+  "return_date": "2026-09-17",
+  "party_name": "Valerie Gray",
+  "vehicle": {
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "license_plate": "LHR-508"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 3,
+      "unit_price": 84.81,
+      "amount": 254.43
+    },
+    {
+      "description": "Additional Driver Fee",
+      "quantity": 1,
+      "unit_price": 14.5,
+      "amount": 14.5
+    },
+    {
+      "description": "GPS Navigation Add-on",
+      "quantity": 3,
+      "unit_price": 9.81,
+      "amount": 29.43
+    }
+  ],
+  "subtotal": 298.36,
+  "tax": 29.84,
+  "total": 328.2,
+  "currency": "USD"
+}

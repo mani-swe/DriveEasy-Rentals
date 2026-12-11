@@ -1,0 +1,16 @@
+GILL TIRE & LUBE   --   SUPPLIER INVOICE
+----------------------------------------------------
+Invoice No :   INV-2026-1045      Date: 09/19/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Toyota Corolla   [Plate: ABC-758]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Brake Pad Replacement (Front Axle)          1   $143.52   $ 143.52
+Interior & Exterior Fleet Detailing         2   $ 61.46   $ 122.92
+------------------------------------------------------------------
+                                              Subtotal: $ 266.44
+                                        Sales Tax (8%): $  21.32
+                                       TOTAL DUE (USD): $ 287.76
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

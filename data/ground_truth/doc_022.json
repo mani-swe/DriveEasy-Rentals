@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_022",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5022",
+  "issue_date": "2026-10-22",
+  "pickup_date": "2026-10-23",
+  "return_date": "2026-10-28",
+  "party_name": "Timothy Wong",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2024,
+    "license_plate": "NYC-352"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 5,
+      "unit_price": 68.16,
+      "amount": 340.8
+    }
+  ],
+  "subtotal": 340.8,
+  "tax": 34.08,
+  "total": 374.88,
+  "currency": "USD"
+}

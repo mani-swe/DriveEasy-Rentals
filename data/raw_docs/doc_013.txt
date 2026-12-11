@@ -1,0 +1,16 @@
+WILLIAMS AUTO CARE   --   SUPPLIER INVOICE
+************************************************
+Invoice No :   INV-2026-1013      Date: Nov 17, 2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : General Shop Supplies (Bulk)
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Full Synthetic Oil & Filter Change          1   $ 94.34   $  94.34
+Battery Replacement - Heavy Duty            1   $125.78   $ 125.78
+Interior & Exterior Fleet Detailing         2   $ 83.14   $ 166.28
+------------------------------------------------------------------
+                                              Subtotal: $ 386.40
+                                       TOTAL DUE (USD): $ 386.40
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

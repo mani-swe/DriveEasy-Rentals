@@ -1,0 +1,16 @@
+JONES MOTORS & SERVICE   --   SUPPLIER INVOICE
+====================================================
+Invoice No :   INV-2026-1017      Date: 10/28/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Suzuki Swift   [Plate: ABC-789]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Battery Replacement - Heavy Duty            2   $152.77   $ 305.54
+Full Synthetic Oil & Filter Change          1   $ 72.46   $  72.46
+AC System Recharge & Inspection             1   $111.45   $ 111.45
+------------------------------------------------------------------
+                                              Subtotal: $ 489.45
+                                       TOTAL DUE (USD): $ 489.45
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

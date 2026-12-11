@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_007",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1007",
+  "issue_date": "2026-09-27",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Barnes Fleet Parts",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "XYZ-941"
+  },
+  "line_items": [
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 2,
+      "unit_price": 84.37,
+      "amount": 168.74
+    }
+  ],
+  "subtotal": 168.74,
+  "tax": 13.5,
+  "total": 182.24,
+  "currency": "USD"
+}

@@ -1,0 +1,16 @@
+DYER FLEET PARTS   --   SUPPLIER INVOICE
+====================================================
+Invoice No :   INV-2026-1041      Date: 2026-10-24
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Ford Escape   [Plate: ISB-596]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Brake Pad Replacement (Front Axle)          1   $189.95   $ 189.95
+4-Wheel Alignment & Tire Rotation           1   $ 84.51   $  84.51
+Interior & Exterior Fleet Detailing         2   $ 81.26   $ 162.52
+------------------------------------------------------------------
+                                              Subtotal: $ 436.98
+                                       TOTAL DUE (USD): $ 436.98
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_003",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1003",
+  "issue_date": "2026-10-23",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Yang Tire & Lube",
+  "vehicle": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2022,
+    "license_plate": "XYZ-881"
+  },
+  "line_items": [
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 2,
+      "unit_price": 67.9,
+      "amount": 135.8
+    },
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 2,
+      "unit_price": 147.17,
+      "amount": 294.34
+    }
+  ],
+  "subtotal": 430.14,
+  "tax": 34.41,
+  "total": 464.55,
+  "currency": "USD"
+}

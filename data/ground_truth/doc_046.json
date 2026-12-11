@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_046",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5046",
+  "issue_date": "2026-09-20",
+  "pickup_date": "2026-09-22",
+  "return_date": "2026-09-27",
+  "party_name": "Sheila Evans",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "DRV-581"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 5,
+      "unit_price": 45.78,
+      "amount": 228.9
+    },
+    {
+      "description": "Collision Damage Waiver (CDW)",
+      "quantity": 5,
+      "unit_price": 17.24,
+      "amount": 86.2
+    },
+    {
+      "description": "GPS Navigation Add-on",
+      "quantity": 5,
+      "unit_price": 8.27,
+      "amount": 41.35
+    }
+  ],
+  "subtotal": 356.45,
+  "tax": 35.65,
+  "total": 392.1,
+  "currency": "USD"
+}

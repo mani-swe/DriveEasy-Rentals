@@ -1,0 +1,35 @@
+{
+  "doc_id": "doc_033",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1033",
+  "issue_date": "2026-08-04",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Burgess Motors & Service",
+  "vehicle": null,
+  "line_items": [
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 71.22,
+      "amount": 142.44
+    },
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 1,
+      "unit_price": 88.48,
+      "amount": 88.48
+    },
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 100.19,
+      "amount": 100.19
+    }
+  ],
+  "subtotal": 331.11,
+  "tax": 26.49,
+  "total": 357.6,
+  "currency": "USD"
+}

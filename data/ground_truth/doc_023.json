@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_023",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1023",
+  "issue_date": "2026-10-10",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Reid Motors & Service",
+  "vehicle": {
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "license_plate": "DRV-344"
+  },
+  "line_items": [
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 66.0,
+      "amount": 132.0
+    },
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 140.65,
+      "amount": 140.65
+    }
+  ],
+  "subtotal": 272.65,
+  "tax": 21.81,
+  "total": 294.46,
+  "currency": "USD"
+}

@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_009",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1009",
+  "issue_date": "2026-11-17",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Moore Tire & Lube",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "license_plate": "DRV-324"
+  },
+  "line_items": [
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 2,
+      "unit_price": 93.64,
+      "amount": 187.28
+    }
+  ],
+  "subtotal": 187.28,
+  "tax": null,
+  "total": 187.28,
+  "currency": "USD"
+}

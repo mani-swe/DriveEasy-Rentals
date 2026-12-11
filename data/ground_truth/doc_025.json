@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_025",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1025",
+  "issue_date": "2026-12-10",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Bowman Tire & Lube",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "ISB-926"
+  },
+  "line_items": [
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 127.56,
+      "amount": 127.56
+    },
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 1,
+      "unit_price": 72.93,
+      "amount": 72.93
+    },
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 1,
+      "unit_price": 100.98,
+      "amount": 100.98
+    }
+  ],
+  "subtotal": 301.47,
+  "tax": null,
+  "total": 301.47,
+  "currency": "USD"
+}

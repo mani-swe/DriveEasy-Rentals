@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_036",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5036",
+  "issue_date": "2026-07-01",
+  "pickup_date": "2026-07-03",
+  "return_date": "2026-07-08",
+  "party_name": "Shannon Hernandez",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "LHR-393"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 5,
+      "unit_price": 53.41,
+      "amount": 267.05
+    },
+    {
+      "description": "Additional Driver Fee",
+      "quantity": 1,
+      "unit_price": 12.21,
+      "amount": 12.21
+    },
+    {
+      "description": "GPS Navigation Add-on",
+      "quantity": 5,
+      "unit_price": 10.7,
+      "amount": 53.5
+    }
+  ],
+  "subtotal": 332.76,
+  "tax": 33.28,
+  "total": 366.04,
+  "currency": "USD"
+}

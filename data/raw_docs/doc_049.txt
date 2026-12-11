@@ -1,0 +1,17 @@
+NIELSEN TIRE & LUBE   --   SUPPLIER INVOICE
+----------------------------------------------------
+Invoice No :   INV-2026-1049      Date: 2026-11-12
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2024 Kia Sportage   [Plate: ABC-706]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Battery Replacement - Heavy Duty            2   $158.26   $ 316.52
+Brake Pad Replacement (Front Axle)          1   $195.74   $ 195.74
+Full Synthetic Oil & Filter Change          1   $ 75.42   $  75.42
+------------------------------------------------------------------
+                                              Subtotal: $ 587.68
+                                        Sales Tax (8%): $  47.01
+                                       TOTAL DUE (USD): $ 634.69
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

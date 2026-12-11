@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_028",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5028",
+  "issue_date": "2026-06-20",
+  "pickup_date": "2026-06-20",
+  "return_date": "2026-06-22",
+  "party_name": "Jennifer Jones",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2024,
+    "license_plate": "RNT-658"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 2,
+      "unit_price": 46.44,
+      "amount": 92.88
+    },
+    {
+      "description": "GPS Navigation Add-on",
+      "quantity": 2,
+      "unit_price": 9.72,
+      "amount": 19.44
+    }
+  ],
+  "subtotal": 112.32,
+  "tax": 11.23,
+  "total": 123.55,
+  "currency": "USD"
+}

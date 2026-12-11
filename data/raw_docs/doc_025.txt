@@ -1,0 +1,16 @@
+BOWMAN TIRE & LUBE   --   SUPPLIER INVOICE
+----------------------------------------------------
+Invoice No :   INV-2026-1025      Date: Dec 10, 2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Ford Escape   [Plate: ISB-926]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+AC System Recharge & Inspection             1   $127.56   $ 127.56
+Full Synthetic Oil & Filter Change          1   $ 72.93   $  72.93
+4-Wheel Alignment & Tire Rotation           1   $100.98   $ 100.98
+------------------------------------------------------------------
+                                              Subtotal: $ 301.47
+                                       TOTAL DUE (USD): $ 301.47
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

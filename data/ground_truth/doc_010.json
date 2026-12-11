@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_010",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5010",
+  "issue_date": "2026-09-04",
+  "pickup_date": "2026-09-05",
+  "return_date": "2026-09-12",
+  "party_name": "Christopher Bernard",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "license_plate": "NYC-165"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 7,
+      "unit_price": 60.39,
+      "amount": 422.73
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 23.77,
+      "amount": 23.77
+    },
+    {
+      "description": "Additional Driver Fee",
+      "quantity": 1,
+      "unit_price": 12.77,
+      "amount": 12.77
+    }
+  ],
+  "subtotal": 459.27,
+  "tax": 45.93,
+  "total": 505.2,
+  "currency": "USD"
+}

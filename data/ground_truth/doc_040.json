@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_040",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5040",
+  "issue_date": "2026-09-29",
+  "pickup_date": "2026-09-30",
+  "return_date": "2026-10-05",
+  "party_name": "Alexandra Le",
+  "vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2022,
+    "license_plate": "RWP-727"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 5,
+      "unit_price": 77.6,
+      "amount": 388.0
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 26.69,
+      "amount": 26.69
+    },
+    {
+      "description": "Additional Driver Fee",
+      "quantity": 1,
+      "unit_price": 10.8,
+      "amount": 10.8
+    }
+  ],
+  "subtotal": 425.49,
+  "tax": 42.55,
+  "total": 468.04,
+  "currency": "USD"
+}

@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_027",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1027",
+  "issue_date": "2026-06-24",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Perez Tire & Lube",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "ABC-441"
+  },
+  "line_items": [
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 2,
+      "unit_price": 127.27,
+      "amount": 254.54
+    }
+  ],
+  "subtotal": 254.54,
+  "tax": 20.36,
+  "total": 274.9,
+  "currency": "USD"
+}

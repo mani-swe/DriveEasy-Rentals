@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_018",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5018",
+  "issue_date": "2026-10-20",
+  "pickup_date": "2026-10-23",
+  "return_date": "2026-10-26",
+  "party_name": "Dylan Miller",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2024,
+    "license_plate": "RWP-927"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 3,
+      "unit_price": 79.45,
+      "amount": 238.35
+    },
+    {
+      "description": "Collision Damage Waiver (CDW)",
+      "quantity": 3,
+      "unit_price": 21.52,
+      "amount": 64.56
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 28.11,
+      "amount": 28.11
+    }
+  ],
+  "subtotal": 331.02,
+  "tax": 33.1,
+  "total": 364.12,
+  "currency": "USD"
+}

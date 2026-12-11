@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_043",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1043",
+  "issue_date": "2026-09-06",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Moore Auto Care",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "license_plate": "KHI-106"
+  },
+  "line_items": [
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 2,
+      "unit_price": 93.84,
+      "amount": 187.68
+    },
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 1,
+      "unit_price": 67.09,
+      "amount": 67.09
+    }
+  ],
+  "subtotal": 254.77,
+  "tax": 20.38,
+  "total": 275.15,
+  "currency": "USD"
+}

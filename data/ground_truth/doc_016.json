@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_016",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5016",
+  "issue_date": "2026-10-14",
+  "pickup_date": "2026-10-17",
+  "return_date": "2026-10-20",
+  "party_name": "Shannon Ray",
+  "vehicle": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2022,
+    "license_plate": "NYC-690"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 3,
+      "unit_price": 63.91,
+      "amount": 191.73
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 22.86,
+      "amount": 22.86
+    }
+  ],
+  "subtotal": 214.59,
+  "tax": 21.46,
+  "total": 236.05,
+  "currency": "USD"
+}

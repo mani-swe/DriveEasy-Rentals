@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_050",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5050",
+  "issue_date": "2026-06-14",
+  "pickup_date": "2026-06-16",
+  "return_date": "2026-06-18",
+  "party_name": "Katherine Rodriguez",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "license_plate": "RWP-208"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 2,
+      "unit_price": 62.34,
+      "amount": 124.68
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 30.61,
+      "amount": 30.61
+    }
+  ],
+  "subtotal": 155.29,
+  "tax": 15.53,
+  "total": 170.82,
+  "currency": "USD"
+}

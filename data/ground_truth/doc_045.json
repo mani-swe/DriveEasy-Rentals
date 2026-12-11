@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_045",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1045",
+  "issue_date": "2026-09-19",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Gill Tire & Lube",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "ABC-758"
+  },
+  "line_items": [
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 143.52,
+      "amount": 143.52
+    },
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 61.46,
+      "amount": 122.92
+    }
+  ],
+  "subtotal": 266.44,
+  "tax": 21.32,
+  "total": 287.76,
+  "currency": "USD"
+}

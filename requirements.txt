@@ -1,0 +1,7 @@
+faker
+jsonschema
+reportlab
+groq
+pypdf
+flask
+python-dotenv

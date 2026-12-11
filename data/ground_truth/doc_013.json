@@ -1,0 +1,35 @@
+{
+  "doc_id": "doc_013",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1013",
+  "issue_date": "2026-11-17",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Williams Auto Care",
+  "vehicle": null,
+  "line_items": [
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 1,
+      "unit_price": 94.34,
+      "amount": 94.34
+    },
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 1,
+      "unit_price": 125.78,
+      "amount": 125.78
+    },
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 83.14,
+      "amount": 166.28
+    }
+  ],
+  "subtotal": 386.4,
+  "tax": null,
+  "total": 386.4,
+  "currency": "USD"
+}

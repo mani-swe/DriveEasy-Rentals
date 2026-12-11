@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_017",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1017",
+  "issue_date": "2026-10-28",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Jones Motors & Service",
+  "vehicle": {
+    "make": "Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "license_plate": "ABC-789"
+  },
+  "line_items": [
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 2,
+      "unit_price": 152.77,
+      "amount": 305.54
+    },
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 1,
+      "unit_price": 72.46,
+      "amount": 72.46
+    },
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 111.45,
+      "amount": 111.45
+    }
+  ],
+  "subtotal": 489.45,
+  "tax": null,
+  "total": 489.45,
+  "currency": "USD"
+}

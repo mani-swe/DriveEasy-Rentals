@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_044",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5044",
+  "issue_date": "2026-06-14",
+  "pickup_date": "2026-06-17",
+  "return_date": "2026-06-21",
+  "party_name": "Sherri Baker",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "license_plate": "RNT-960"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 4,
+      "unit_price": 63.7,
+      "amount": 254.8
+    }
+  ],
+  "subtotal": 254.8,
+  "tax": 25.48,
+  "total": 280.28,
+  "currency": "USD"
+}

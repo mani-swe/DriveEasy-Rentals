@@ -1,0 +1,15 @@
+PEREZ TIRE & LUBE   --   SUPPLIER INVOICE
+************************************************
+Invoice No :   INV-2026-1027      Date: 06/24/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Toyota Corolla   [Plate: ABC-441]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Battery Replacement - Heavy Duty            2   $127.27   $ 254.54
+------------------------------------------------------------------
+                                              Subtotal: $ 254.54
+                                        Sales Tax (8%): $  20.36
+                                       TOTAL DUE (USD): $ 274.90
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

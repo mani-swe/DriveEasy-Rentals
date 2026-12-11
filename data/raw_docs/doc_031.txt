@@ -1,0 +1,16 @@
+DAY AUTO CARE   --   SUPPLIER INVOICE
+====================================================
+Invoice No :   INV-2026-1031      Date: 12/08/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2024 Kia Sportage   [Plate: XYZ-936]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+4-Wheel Alignment & Tire Rotation           1   $ 82.80   $  82.80
+Battery Replacement - Heavy Duty            1   $137.93   $ 137.93
+------------------------------------------------------------------
+                                              Subtotal: $ 220.73
+                                        Sales Tax (8%): $  17.66
+                                       TOTAL DUE (USD): $ 238.39
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

@@ -1,0 +1,17 @@
+CONNER FLEET PARTS   --   SUPPLIER INVOICE
+----------------------------------------------------
+Invoice No :   INV-2026-1037      Date: Jul 15, 2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Ford Escape   [Plate: ISB-779]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+AC System Recharge & Inspection             1   $116.91   $ 116.91
+4-Wheel Alignment & Tire Rotation           1   $103.23   $ 103.23
+Full Synthetic Oil & Filter Change          1   $ 65.73   $  65.73
+------------------------------------------------------------------
+                                              Subtotal: $ 285.87
+                                        Sales Tax (8%): $  22.87
+                                       TOTAL DUE (USD): $ 308.74
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

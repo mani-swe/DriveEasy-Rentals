@@ -1,0 +1,15 @@
+ROMERO FLEET PARTS   --   SUPPLIER INVOICE
+====================================================
+Invoice No :   INV-2026-1047      Date: Oct 16, 2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : General Shop Supplies (Bulk)
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+AC System Recharge & Inspection             1   $ 99.54   $  99.54
+------------------------------------------------------------------
+                                              Subtotal: $  99.54
+                                        Sales Tax (8%): $   7.96
+                                       TOTAL DUE (USD): $ 107.50
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_042",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5042",
+  "issue_date": "2026-11-06",
+  "pickup_date": "2026-11-09",
+  "return_date": "2026-11-16",
+  "party_name": "Martin Rodriguez",
+  "vehicle": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2022,
+    "license_plate": "RNT-165"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 7,
+      "unit_price": 61.59,
+      "amount": 431.13
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 26.24,
+      "amount": 26.24
+    }
+  ],
+  "subtotal": 457.37,
+  "tax": 45.74,
+  "total": 503.11,
+  "currency": "USD"
+}

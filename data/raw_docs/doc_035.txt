@@ -1,0 +1,15 @@
+HICKS TIRE & LUBE   --   SUPPLIER INVOICE
+************************************************
+Invoice No :   INV-2026-1035      Date: Jul 10, 2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2023 Ford Escape   [Plate: ISB-230]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Interior & Exterior Fleet Detailing         2   $ 73.71   $ 147.42
+------------------------------------------------------------------
+                                              Subtotal: $ 147.42
+                                        Sales Tax (8%): $  11.79
+                                       TOTAL DUE (USD): $ 159.21
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_029",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1029",
+  "issue_date": "2026-12-08",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Hahn Auto Care",
+  "vehicle": {
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "license_plate": "XYZ-782"
+  },
+  "line_items": [
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 2,
+      "unit_price": 109.08,
+      "amount": 218.16
+    }
+  ],
+  "subtotal": 218.16,
+  "tax": 17.45,
+  "total": 235.61,
+  "currency": "USD"
+}

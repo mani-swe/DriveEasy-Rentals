@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_039",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1039",
+  "issue_date": "2026-09-12",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Rice Auto Care",
+  "vehicle": {
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2024,
+    "license_plate": "KHI-324"
+  },
+  "line_items": [
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 2,
+      "unit_price": 122.26,
+      "amount": 244.52
+    }
+  ],
+  "subtotal": 244.52,
+  "tax": 19.56,
+  "total": 264.08,
+  "currency": "USD"
+}

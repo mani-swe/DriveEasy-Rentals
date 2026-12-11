@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_049",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1049",
+  "issue_date": "2026-11-12",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Nielsen Tire & Lube",
+  "vehicle": {
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "license_plate": "ABC-706"
+  },
+  "line_items": [
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 2,
+      "unit_price": 158.26,
+      "amount": 316.52
+    },
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 195.74,
+      "amount": 195.74
+    },
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 1,
+      "unit_price": 75.42,
+      "amount": 75.42
+    }
+  ],
+  "subtotal": 587.68,
+  "tax": 47.01,
+  "total": 634.69,
+  "currency": "USD"
+}

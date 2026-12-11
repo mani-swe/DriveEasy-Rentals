@@ -1,0 +1,16 @@
+YANG TIRE & LUBE   --   SUPPLIER INVOICE
+************************************************
+Invoice No :   INV-2026-1003      Date: 10/23/2026
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2022 Hyundai Elantra   [Plate: XYZ-881]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+Full Synthetic Oil & Filter Change          2   $ 67.90   $ 135.80
+Battery Replacement - Heavy Duty            2   $147.17   $ 294.34
+------------------------------------------------------------------
+                                              Subtotal: $ 430.14
+                                        Sales Tax (8%): $  34.41
+                                       TOTAL DUE (USD): $ 464.55
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

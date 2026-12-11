@@ -1,0 +1,35 @@
+{
+  "doc_id": "doc_015",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1015",
+  "issue_date": "2026-09-29",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Carter Motors & Service",
+  "vehicle": null,
+  "line_items": [
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 144.97,
+      "amount": 144.97
+    },
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 99.16,
+      "amount": 99.16
+    },
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 1,
+      "unit_price": 158.68,
+      "amount": 158.68
+    }
+  ],
+  "subtotal": 402.81,
+  "tax": null,
+  "total": 402.81,
+  "currency": "USD"
+}

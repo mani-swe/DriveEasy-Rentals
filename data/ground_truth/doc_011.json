@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_011",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1011",
+  "issue_date": "2026-08-18",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Garcia Auto Care",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "DRV-214"
+  },
+  "line_items": [
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 50.11,
+      "amount": 100.22
+    },
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 2,
+      "unit_price": 208.03,
+      "amount": 416.06
+    }
+  ],
+  "subtotal": 516.28,
+  "tax": 41.3,
+  "total": 557.58,
+  "currency": "USD"
+}

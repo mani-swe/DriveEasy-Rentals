@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_035",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1035",
+  "issue_date": "2026-07-10",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Hicks Tire & Lube",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "ISB-230"
+  },
+  "line_items": [
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 73.71,
+      "amount": 147.42
+    }
+  ],
+  "subtotal": 147.42,
+  "tax": 11.79,
+  "total": 159.21,
+  "currency": "USD"
+}

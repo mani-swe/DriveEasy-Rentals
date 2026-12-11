@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_041",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1041",
+  "issue_date": "2026-10-24",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Dyer Fleet Parts",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "ISB-596"
+  },
+  "line_items": [
+    {
+      "description": "Brake Pad Replacement (Front Axle)",
+      "quantity": 1,
+      "unit_price": 189.95,
+      "amount": 189.95
+    },
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 1,
+      "unit_price": 84.51,
+      "amount": 84.51
+    },
+    {
+      "description": "Interior & Exterior Fleet Detailing",
+      "quantity": 2,
+      "unit_price": 81.26,
+      "amount": 162.52
+    }
+  ],
+  "subtotal": 436.98,
+  "tax": null,
+  "total": 436.98,
+  "currency": "USD"
+}

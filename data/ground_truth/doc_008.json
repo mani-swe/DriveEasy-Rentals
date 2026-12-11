@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_008",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5008",
+  "issue_date": "2026-09-09",
+  "pickup_date": "2026-09-11",
+  "return_date": "2026-09-14",
+  "party_name": "Rhonda Smith",
+  "vehicle": {
+    "make": "Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "license_plate": "RWP-758"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 3,
+      "unit_price": 63.35,
+      "amount": 190.05
+    },
+    {
+      "description": "GPS Navigation Add-on",
+      "quantity": 3,
+      "unit_price": 8.99,
+      "amount": 26.97
+    }
+  ],
+  "subtotal": 217.02,
+  "tax": 21.7,
+  "total": 238.72,
+  "currency": "USD"
+}

@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_037",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1037",
+  "issue_date": "2026-07-15",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Conner Fleet Parts",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Escape",
+    "year": 2023,
+    "license_plate": "ISB-779"
+  },
+  "line_items": [
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 116.91,
+      "amount": 116.91
+    },
+    {
+      "description": "4-Wheel Alignment & Tire Rotation",
+      "quantity": 1,
+      "unit_price": 103.23,
+      "amount": 103.23
+    },
+    {
+      "description": "Full Synthetic Oil & Filter Change",
+      "quantity": 1,
+      "unit_price": 65.73,
+      "amount": 65.73
+    }
+  ],
+  "subtotal": 285.87,
+  "tax": 22.87,
+  "total": 308.74,
+  "currency": "USD"
+}

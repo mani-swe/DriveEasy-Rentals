@@ -1,0 +1,15 @@
+HAHN AUTO CARE   --   SUPPLIER INVOICE
+====================================================
+Invoice No :   INV-2026-1029      Date: 2026-12-08
+Bill To    : DriveEasy Rentals - Fleet Operations
+Fleet Unit : 2024 Kia Sportage   [Plate: XYZ-782]
+
+ITEM DESCRIPTION                          QTY    RATE      AMOUNT
+------------------------------------------------------------------
+4-Wheel Alignment & Tire Rotation           2   $109.08   $ 218.16
+------------------------------------------------------------------
+                                              Subtotal: $ 218.16
+                                        Sales Tax (8%): $  17.45
+                                       TOTAL DUE (USD): $ 235.61
+
+Note: Synthetic sample invoice generated for DriveEasy AI extraction testing.

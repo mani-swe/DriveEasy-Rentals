@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_026",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5026",
+  "issue_date": "2026-09-30",
+  "pickup_date": "2026-10-01",
+  "return_date": "2026-10-08",
+  "party_name": "Frederick Tate",
+  "vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2022,
+    "license_plate": "RNT-803"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 7,
+      "unit_price": 70.37,
+      "amount": 492.59
+    },
+    {
+      "description": "Airport Pickup Surcharge",
+      "quantity": 1,
+      "unit_price": 23.77,
+      "amount": 23.77
+    }
+  ],
+  "subtotal": 516.36,
+  "tax": 51.64,
+  "total": 568.0,
+  "currency": "USD"
+}

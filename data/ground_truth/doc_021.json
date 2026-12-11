@@ -1,0 +1,34 @@
+{
+  "doc_id": "doc_021",
+  "doc_type": "invoice",
+  "source_format": "txt",
+  "document_number": "INV-2026-1021",
+  "issue_date": "2026-08-24",
+  "pickup_date": null,
+  "return_date": null,
+  "party_name": "Kelly Auto Care",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "license_plate": "ABC-698"
+  },
+  "line_items": [
+    {
+      "description": "AC System Recharge & Inspection",
+      "quantity": 1,
+      "unit_price": 92.28,
+      "amount": 92.28
+    },
+    {
+      "description": "Battery Replacement - Heavy Duty",
+      "quantity": 1,
+      "unit_price": 158.31,
+      "amount": 158.31
+    }
+  ],
+  "subtotal": 250.59,
+  "tax": null,
+  "total": 250.59,
+  "currency": "USD"
+}

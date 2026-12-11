@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DriveEasy Rentals — Extractor</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --soft: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #4f46e5;
+      --primary-2: #06b6d4;
+      --accent-soft: #eef2ff;
+      --success: #10b981;
+      --error: #ef4444;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(at 10% 10%, rgba(79, 70, 229, 0.08) 0px, transparent 50%),
+        radial-gradient(at 90% 15%, rgba(6, 182, 212, 0.09) 0px, transparent 50%),
+        radial-gradient(at 50% 95%, rgba(16, 185, 129, 0.06) 0px, transparent 50%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 2.2rem 1rem;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.97) translateY(6px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .brand h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .grad-text {
+      background: linear-gradient(120deg, var(--primary), var(--primary-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-top: 0.35rem;
+    }
+
+    .model-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+      padding: 0.48rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      animation: floatSoft 3.5s ease-in-out infinite;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 820px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.6rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 16px 36px rgba(79, 70, 229, 0.09);
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .dropzone {
+      position: relative;
+      border: 2px dashed #cbd5e1;
+      border-radius: 16px;
+      padding: 2rem 1.2rem;
+      text-align: center;
+      background: var(--soft);
+      transition: all 0.22s ease;
+      cursor: pointer;
+      margin-bottom: 1.2rem;
+    }
+
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--primary);
+      background: var(--accent-soft);
+      transform: scale(1.01);
+    }
+
+    .dropzone input[type="file"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    .drop-icon {
+      font-size: 1.8rem;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+      transition: transform 0.25s ease;
+    }
+
+    .dropzone:hover .drop-icon {
+      transform: translateY(-3px) rotate(-4deg);
+    }
+
+    .drop-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .drop-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    .file-chip {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--accent-soft);
+      border: 1px solid #c7d2fe;
+      color: var(--primary);
+      padding: 0.55rem 0.85rem;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+      animation: popIn 0.25s ease;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 0.9rem 1.1rem;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.26);
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 12px 24px rgba(79, 70, 229, 0.34);
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .out-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.9rem;
+    }
+
+    .badge-status {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--muted);
+    }
+
+    .badge-ok {
+      background: rgba(16, 185, 129, 0.14);
+      color: #059669;
+    }
+
+    .badge-err {
+      background: rgba(239, 68, 68, 0.14);
+      color: #dc2626;
+    }
+
+    .stats {
+      display: none;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.7rem;
+      margin-bottom: 1rem;
+      animation: popIn 0.3s ease;
+    }
+
+    .stat-box {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.7rem 0.85rem;
+      transition: transform 0.2s ease;
+    }
+
+    .stat-box:hover {
+      transform: translateY(-2px);
+    }
+
+    .stat-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .stat-val {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin-top: 0.2rem;
+      color: var(--text);
+    }
+
+    pre {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+      max-height: 430px;
+      overflow: auto;
+      font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 0.83rem;
+      line-height: 1.55;
+      color: #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>DriveEasy <span class="grad-text">Extractor</span></h1>
+        <p>Drop a rental form or supplier invoice — get clean, validated JSON ✨</p>
+      </div>
+      <div class="model-pill">⚡ {{ model_name }}</div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Upload Document</h2>
+        <form id="uploadForm">
+          <div class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" name="document" accept=".txt,.pdf" />
+            <div class="drop-icon">📄</div>
+            <div class="drop-title">Click to pick or drag &amp; drop a file</div>
+            <div class="drop-sub">Supports .txt and .pdf (up to 5 MB)</div>
+          </div>
+
+          <div class="file-chip" id="fileChip">
+            <span id="fileName">No file</span>
+            <span>Ready</span>
+          </div>
+
+          <button type="submit" class="btn" id="submitBtn">Extract JSON 🚀</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="out-header">
+          <h2>Validated Output</h2>
+          <span class="badge-status" id="statusBadge">Idle</span>
+        </div>
+
+        <div class="stats" id="statsRow">
+          <div class="stat-box">
+            <div class="stat-label">Type</div>
+            <div class="stat-val" id="valType">-</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Doc #</div>
+            <div class="stat-val" id="valNum">-</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Total</div>
+            <div class="stat-val" id="valTotal">-</div>
+          </div>
+        </div>
+
+        <pre id="jsonOut">{
+  "message": "Upload a .txt or .pdf document to see validated JSON output."
+}</pre>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('uploadForm');
+    const fileInput = document.getElementById('fileInput');
+    const dropzone = document.getElementById('dropzone');
+    const fileChip = document.getElementById('fileChip');
+    const fileName = document.getElementById('fileName');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusBadge = document.getElementById('statusBadge');
+    const statsRow = document.getElementById('statsRow');
+    const jsonOut = document.getElementById('jsonOut');
+
+    function showSelectedFile(file) {
+      if (!file) {
+        fileChip.style.display = 'none';
+        return;
+      }
+      fileName.textContent = file.name;
+      fileChip.style.display = 'flex';
+    }
+
+    fileInput.addEventListener('change', () => showSelectedFile(fileInput.files[0]));
+
+    ['dragenter', 'dragover'].forEach(evt => {
+      dropzone.addEventListener(evt, e => {
+        e.preventDefault();
+        dropzone.classList.add('dragover');
+      });
+    });
+
+    ['dragleave', 'drop'].forEach(evt => {
+      dropzone.addEventListener(evt, e => {
+        e.preventDefault();
+        dropzone.classList.remove('dragover');
+      });
+    });
+
+    dropzone.addEventListener('drop', e => {
+      if (e.dataTransfer.files.length) {
+        fileInput.files = e.dataTransfer.files;
+        showSelectedFile(fileInput.files[0]);
+      }
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!fileInput.files.length) {
+        statusBadge.className = 'badge-status badge-err';
+        statusBadge.textContent = 'No File';
+        jsonOut.textContent = JSON.stringify({
+          status: 'error',
+          error_code: 'NO_FILE_SELECTED',
+          message: 'Please choose a .txt or .pdf file first.'
+        }, null, 2);
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Extracting... ✨';
+      statusBadge.className = 'badge-status';
+      statusBadge.textContent = 'Working...';
+      statsRow.style.display = 'none';
+
+      const formData = new FormData(form);
+      try {
+        const res = await fetch('/api/extract', { method: 'POST', body: formData });
+        const payload = await res.json();
+        jsonOut.textContent = JSON.stringify(payload, null, 2);
+
+        if (res.ok && payload.status === 'success') {
+          statusBadge.className = 'badge-status badge-ok';
+          statusBadge.textContent = 'Validated ✓';
+          document.getElementById('valType').textContent = payload.data.doc_type;
+          document.getElementById('valNum').textContent = payload.data.document_number;
+          document.getElementById('valTotal').textContent = '$' + Number(payload.data.total).toFixed(2);
+          statsRow.style.display = 'grid';
+        } else {
+          statusBadge.className = 'badge-status badge-err';
+          statusBadge.textContent = payload.error_code || 'Error';
+        }
+      } catch (err) {
+        statusBadge.className = 'badge-status badge-err';
+        statusBadge.textContent = 'Request Failed';
+        jsonOut.textContent = JSON.stringify({ status: 'error', message: err.message }, null, 2);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Extract JSON 🚀';
+      }
+    });
+  </script>
+</body>
+</html>

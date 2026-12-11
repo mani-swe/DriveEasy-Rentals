@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_012",
+  "doc_type": "rental_form",
+  "source_format": "pdf",
+  "document_number": "RNT-2026-5012",
+  "issue_date": "2026-08-26",
+  "pickup_date": "2026-08-28",
+  "return_date": "2026-09-04",
+  "party_name": "Ryan Munoz",
+  "vehicle": {
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "license_plate": "RNT-482"
+  },
+  "line_items": [
+    {
+      "description": "Daily Vehicle Rental Rate",
+      "quantity": 7,
+      "unit_price": 75.5,
+      "amount": 528.5
+    },
+    {
+      "description": "Collision Damage Waiver (CDW)",
+      "quantity": 7,
+      "unit_price": 18.24,
+      "amount": 127.68
+    },
+    {
+      "description": "Additional Driver Fee",
+      "quantity": 1,
+      "unit_price": 10.1,
+      "amount": 10.1
+    }
+  ],
+  "subtotal": 666.28,
+  "tax": 66.63,
+  "total": 732.91,
+  "currency": "USD"
+}
