@@ -5,3 +5,4 @@ groq
 pypdf
 flask
 python-dotenv
+pandas
