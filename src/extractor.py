@@ -12,6 +12,7 @@ load_dotenv()
 
 SCHEMA_PATH = Path("schemas/extraction_schema.json")
 DEFAULT_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+MAX_TEXT_CHARS = 25000
 ALLOWED_EXTENSIONS = {".txt", ".pdf"}
 
 
@@ -104,6 +105,13 @@ def read_document_text(file_path: Path) -> str:
     cleaned = text.strip()
     if not cleaned:
         raise ExtractionError("EMPTY_DOCUMENT", f"Document '{file_path.name}' is blank or contains no extractable text.")
+
+    if len(cleaned) > MAX_TEXT_CHARS:
+        raise ExtractionError(
+            "DOCUMENT_TOO_LARGE",
+            f"Document exceeds maximum allowed size ({MAX_TEXT_CHARS} characters).",
+            details={"char_count": len(cleaned), "max_chars": MAX_TEXT_CHARS},
+        )
 
     return cleaned
 
