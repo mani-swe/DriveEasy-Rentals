@@ -219,7 +219,7 @@ DriveEasy-Rentals/
 │   └── eval_details.json              # Per-document evaluation records (Task 3)
 ├── data/
 │   ├── raw_docs/                      # 50 generated sample documents (25 .txt + 25 .pdf)
-│   └── ground_truth/                 # 50 matching ground-truth JSON files
+│   └── ground_truth/                  # 50 matching ground-truth JSON files
 ├── src/
 │   ├── __init__.py
 │   ├── generate_data.py               # Deterministic synthetic document & label generator
