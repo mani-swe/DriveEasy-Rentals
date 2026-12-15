@@ -1,3 +1,4 @@
+import os
 import tempfile
 from pathlib import Path
 from flask import Flask, jsonify, render_template, request
@@ -10,6 +11,15 @@ app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # 5 MB upload cap
 @app.route("/")
 def index():
     return render_template("index.html", model_name=DEFAULT_MODEL)
+
+
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({
+        "status": "ok",
+        "service": "driveeasy-extraction-service",
+        "model": os.getenv("GROQ_MODEL", DEFAULT_MODEL),
+    }), 200
 
 
 @app.route("/api/extract", methods=["POST"])
